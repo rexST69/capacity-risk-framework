@@ -1,0 +1,65 @@
+State,Districts,Avg_CSS,False_Stable_Count,Avg_UPR,Avg_VI,High_Stress_Districts,Dominant_Typology
+Maharashtra,53,2.73,0,37.57,16030.0,40,Volatile Shock
+Rajasthan,45,1.39,20,46.72,6947.0,12,Baseline Stable
+Daman & Diu,2,1.27,0,57.19,78.0,1,Chronic Load
+Chhattisgarh,39,1.07,4,27.52,7003.0,18,Baseline Stable
+Manipur,13,0.79,0,34.11,5769.0,4,Baseline Stable
+Uttarakhand,15,0.76,0,21.76,6593.0,4,Baseline Stable
+Bihar,47,0.61,14,12.28,8212.0,14,Baseline Stable
+Andhra Pradesh,45,0.5,3,25.71,3811.0,13,Baseline Stable
+Kerala,15,0.47,3,17.55,5859.0,2,Baseline Stable
+Uttar Pradesh,93,0.31,28,13.5,8186.0,27,Baseline Stable
+Tamil Nadu,46,0.28,11,17.07,6161.0,10,Baseline Stable
+Gujarat,39,0.25,9,12.15,5938.0,5,Baseline Stable
+Daman and Diu,2,0.22,0,32.2,212.0,0,Chronic Load
+Punjab,27,0.15,1,23.72,2142.0,0,Baseline Stable
+Dadra and Nagar Haveli,1,0.04,0,21.55,2026.0,0,Baseline Stable
+Madhya Pradesh,60,-0.1,13,8.37,4742.0,2,Baseline Stable
+Dadra & Nagar Haveli,1,-0.1,0,25.37,41.0,0,Baseline Stable
+Tripura,9,-0.12,0,18.64,1798.0,0,Baseline Stable
+Puducherry,4,-0.13,0,22.36,681.0,0,Baseline Stable
+Jharkhand,34,-0.14,4,12.5,3363.0,0,Baseline Stable
+Arunachal Pradesh,25,-0.15,0,23.59,212.0,1,Baseline Stable
+Delhi,14,-0.18,5,15.64,5216.0,1,Baseline Stable
+Nagaland,17,-0.22,0,22.04,214.0,1,Baseline Stable
+Himachal Pradesh,14,-0.24,0,18.34,1086.0,0,Baseline Stable
+Telangana,41,-0.27,1,18.87,1545.0,1,Baseline Stable
+Assam,37,-0.33,2,13.25,1940.0,0,Baseline Stable
+Karnataka,54,-0.33,0,11.56,2584.0,1,Baseline Stable
+Dadra and Nagar Haveli and Daman and Diu,3,-0.35,0,19.34,107.0,0,Baseline Stable
+West Bengal,60,-0.38,9,11.28,4195.0,8,Baseline Stable
+ODISHA,1,-0.39,0,18.88,3.0,0,Baseline Stable
+Sikkim,10,-0.39,0,18.06,193.0,0,Baseline Stable
+Lakshadweep,1,-0.47,0,16.45,155.0,0,Baseline Stable
+Haryana,25,-0.51,2,14.22,3405.0,0,Baseline Stable
+Ladakh,2,-0.55,0,14.05,329.0,0,Baseline Stable
+Andaman and Nicobar Islands,5,-0.56,0,21.49,218.0,0,Baseline Stable
+WESTBENGAL,1,-0.6,0,14.0,7.0,0,Baseline Stable
+West  Bengal,1,-0.6,0,13.93,10.0,0,Baseline Stable
+Mizoram,12,-0.6,0,13.13,205.0,0,Baseline Stable
+Chandigarh,3,-0.66,0,8.47,1118.0,0,Baseline Stable
+Odisha,48,-0.68,1,15.1,1304.0,0,Baseline Stable
+andhra pradesh,2,-0.76,0,10.25,5.0,0,Baseline Stable
+odisha,1,-0.81,0,9.0,4.0,0,Baseline Stable
+WEST BENGAL,3,-0.86,0,7.79,4.0,0,Baseline Stable
+Westbengal,2,-0.89,0,7.29,10.0,0,Baseline Stable
+Meghalaya,13,-0.92,0,5.29,336.0,0,Baseline Stable
+Pondicherry,5,-0.94,0,12.35,315.0,0,Baseline Stable
+west Bengal,1,-1.03,0,4.0,2.0,0,Baseline Stable
+West bengal,3,-1.04,0,3.62,3.0,0,Baseline Stable
+Chhatisgarh,1,-1.1,0,2.25,1.0,0,Baseline Stable
+West Bangal,3,-1.29,0,10.41,7.0,0,Baseline Stable
+Jammu and Kashmir,28,-1.32,1,9.89,1995.0,0,Baseline Stable
+Jammu & Kashmir,15,-1.38,0,3.35,5.0,0,Baseline Stable
+Goa,5,-1.42,0,14.79,711.0,0,Baseline Stable
+Orissa,39,-1.48,0,9.37,80.0,0,Baseline Stable
+West Bengli,1,-4.34,0,1.5,1.0,0,Baseline Stable
+Darbhanga,1,-5.93,0,2.0,0.0,0,Baseline Stable
+Madanapalle,1,-5.93,0,2.0,0.0,0,Baseline Stable
+Jaipur,1,-5.93,0,2.0,0.0,0,Baseline Stable
+BALANAGAR,1,-5.93,0,2.0,0.0,0,Baseline Stable
+Uttaranchal,4,-5.94,0,1.75,0.0,0,Baseline Stable
+Tamilnadu,1,-5.97,0,1.0,0.0,0,Baseline Stable
+Raja Annamalai Puram,1,-5.97,0,1.0,0.0,0,Baseline Stable
+Puttenahalli,1,-5.97,0,1.0,0.0,0,Baseline Stable
+Nagpur,1,-5.97,0,1.0,0.0,0,Baseline Stable

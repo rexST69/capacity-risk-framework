@@ -1,0 +1,11 @@
+Metric,Value,Description
+Total Regions,1098,Total analyzed regions
+High Stress Regions,165 (15.0%),Regions requiring priority attention
+False Stability Flags,131 (11.9%),Regions showing false stability pattern
+VI-driven Regions,778 (70.9%),Volatility as dominant stress driver
+UPR-driven Regions,163 (14.8%),Update pressure as dominant stress driver
+ULI-driven Regions,157 (14.3%),Load intensity as dominant stress driver
+Baseline Stable,905 (82.4%),Stable operational pattern
+Compound Stress,13 (1.2%),High UPR + High VI simultaneously
+Chronic Load,32 (2.9%),Persistent update pressure
+Volatile Shock,119 (10.8%),High volatility without chronic load
